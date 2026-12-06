@@ -22,7 +22,7 @@
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C logo" />
   <img width="10" />
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=flat&logo=rust&logoColor=white" height="40" alt="Rust logo" />
+  <img src="https://cdn.simpleicons.org/rust/CE422B" height="40" alt="Rust logo" />
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="Dart logo" />
   <img width="10" />
